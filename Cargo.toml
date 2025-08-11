@@ -1,0 +1,20 @@
+[package]
+name = "oppla_llm_client"
+version = "0.1.0"
+edition = "2021"
+authors = ["Oppla Team"]
+description = "A client for interacting with Oppla LLM API with dynamic provider support"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/Oppla/oppla_llm_client"
+keywords = ["llm", "ai", "oppla", "language-model"]
+categories = ["api-bindings", "development-tools"]
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+anyhow = "1.0"
+strum = { version = "0.27", features = ["derive"] }
+uuid = { version = "1.0", features = ["serde"] }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["full"] }
